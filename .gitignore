@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ------------------------------------------------------------------
+# Scraped novel output folders (created via `python main.py -o <name>`)
+# Folder names are arbitrary per novel (e.g. chuunipart1, gateskill),
+# so instead of listing them: ignore EVERYTHING at the repo root,
+# then whitelist the project source files below.
+# Note: gitignore never affects already-tracked files, so the source
+# files below stay tracked regardless; the negations are explicit
+# documentation and cover any future re-clone/add.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/main.py
+!/autoscrape.py
+!/pyproject.toml
+!/uv.lock
