@@ -93,6 +93,8 @@ def extract_episode_body(html: str) -> str:
     for p in body_div.find_all("p"):
         if p.get("class") and "blank" in p.get("class", []):
             continue
+        for br in p.find_all("br"):
+            br.replace_with("  \n")
         text = p.get_text()
         if text.strip():
             paragraphs.append(text)
